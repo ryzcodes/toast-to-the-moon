@@ -16,7 +16,6 @@ public class Main extends GameApp {
     private ImageRegion lightImage;
 
     @Override public void settings() {
-        padding(10);
         size(640, 800);
     }
 
