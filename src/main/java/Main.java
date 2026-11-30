@@ -71,7 +71,7 @@ public class Main extends GameApp {
         image(lightImage, 0, 0, width(), height());
         fill(Color.rgb(253, 253, 253));
         textSize(15);
-        text("Use the Light to Find All the Flies!", 20, 30);
+        text("Use the Light to Find All the Flies!", 19, 30);
         for (Coin each : coins) each.draw(this);
         player.draw(this);
 }
