@@ -1,13 +1,13 @@
 import zero.Color;
 import zero.GameApp;
 
-public class Coin {
+public class Fly {
     private final double x;
     private final double y;
     private final double size = 18;
     private boolean collected;
 
-    public Coin(double x, double y) {
+    public Fly(double x, double y) {
         this.x = x;
         this.y = y;
     }

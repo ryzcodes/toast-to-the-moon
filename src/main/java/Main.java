@@ -8,7 +8,7 @@ import zero.ImageRegion;
 
 public class Main extends GameApp {
     private Player player;
-    private Coin[] coins;
+    private Fly[] coins;
     private int points;
     private boolean won;
     private Label scoreLabel;
@@ -32,8 +32,8 @@ public class Main extends GameApp {
 
     public void restart() {
         player = new Player(40, 180);
-        coins = new Coin[] {
-            new Coin(80, 180), new Coin(60, 450), new Coin(540, 300)
+        coins = new Fly[] {
+            new Fly(80, 180), new Fly(60, 450), new Fly(540, 300)
         };
         points = 0;
         won = false;
@@ -52,7 +52,7 @@ public class Main extends GameApp {
         if (keyDown(Key.DOWN)) vertical++;
         player.update(horizontal, vertical, seconds, width(), height());
 
-        for (Coin each : coins) {
+        for (Fly each : coins) {
             if (!each.isCollected() && each.touches(player)) {
                 each.collect();
                 points++;
@@ -71,7 +71,7 @@ public class Main extends GameApp {
         fill(Color.rgb(253, 253, 253));
         textSize(15);
         text("Use the Light to Find All the Flies!", 19, 30);
-        for (Coin each : coins) each.draw(this);
+        for (Fly each : coins) each.draw(this);
         player.draw(this);
 }
 
